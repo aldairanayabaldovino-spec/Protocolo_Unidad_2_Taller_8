@@ -9,6 +9,7 @@
  */
 public class Vehiculo {
     
+    //vehiiculo
     protected String marca;
     protected int velocidadMaxima;
     
